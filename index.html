@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Microsoft AI Engineering Prompt Maker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">MICROSOFT AI ENGINEERING TOOLKIT</p>
+      <h1>Prompt Maker</h1>
+      <p class="subtitle">Build structured prompts for Microsoft Copilot, Azure OpenAI, GitHub Copilot, and AI engineering workflows.</p>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel form-panel">
+      <h2>Prompt Settings</h2>
+
+      <label for="platform">Microsoft AI Platform</label>
+      <select id="platform">
+        <option>Microsoft Copilot</option>
+        <option>Azure OpenAI Service</option>
+        <option>GitHub Copilot</option>
+        <option>Microsoft Foundry</option>
+        <option>Power Platform Copilot</option>
+        <option>Microsoft 365 Copilot</option>
+      </select>
+
+      <label for="role">AI Role</label>
+      <input id="role" type="text" placeholder="Example: Senior Azure AI Engineer" />
+
+      <label for="goal">Main Goal</label>
+      <textarea id="goal" rows="4" placeholder="Describe exactly what you want the AI to accomplish."></textarea>
+
+      <label for="context">Context</label>
+      <textarea id="context" rows="4" placeholder="Add project details, audience, technology stack, or business background."></textarea>
+
+      <label for="requirements">Requirements</label>
+      <textarea id="requirements" rows="5" placeholder="Enter one requirement per line."></textarea>
+
+      <label for="format">Output Format</label>
+      <select id="format">
+        <option>Step-by-step instructions</option>
+        <option>Production-ready code</option>
+        <option>Technical architecture document</option>
+        <option>JSON</option>
+        <option>Markdown report</option>
+        <option>Table</option>
+        <option>Checklist</option>
+      </select>
+
+      <label for="tone">Tone</label>
+      <select id="tone">
+        <option>Professional</option>
+        <option>Beginner-friendly</option>
+        <option>Technical and detailed</option>
+        <option>Concise</option>
+        <option>Executive</option>
+      </select>
+
+      <label for="constraints">Constraints and Safety Rules</label>
+      <textarea id="constraints" rows="4" placeholder="Example: Do not expose API keys. Use environment variables. Include error handling."></textarea>
+
+      <div class="button-row">
+        <button id="generateBtn" class="primary">Generate Prompt</button>
+        <button id="clearBtn" class="secondary">Clear</button>
+      </div>
+    </section>
+
+    <section class="panel output-panel">
+      <div class="output-header">
+        <h2>Generated Prompt</h2>
+        <button id="copyBtn" class="secondary">Copy Prompt</button>
+      </div>
+      <pre id="output">Your generated Microsoft AI engineering prompt will appear here.</pre>
+
+      <h3>Quick Templates</h3>
+      <div class="template-grid">
+        <button class="template" data-template="azure-chatbot">Azure AI Chatbot</button>
+        <button class="template" data-template="rag">RAG Application</button>
+        <button class="template" data-template="copilot-agent">Copilot Agent</button>
+        <button class="template" data-template="code-review">GitHub Copilot Review</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built for learning, portfolio projects, and Microsoft AI engineering workflows.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
